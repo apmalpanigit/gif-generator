@@ -1,0 +1,5 @@
+{
+  "name": "GIF Generator",
+  "description": "An application that generates an animated GIF from a user-provided image and a text prompt using AI.",
+  "requestFramePermissions": []
+}
